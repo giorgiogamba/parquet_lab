@@ -1,0 +1,8 @@
+[package]
+name = "parquet-lab"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+arrow-array = "60.2.0"
+parquet = "60.2.0"
